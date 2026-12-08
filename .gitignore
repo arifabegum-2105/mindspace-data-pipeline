@@ -1,0 +1,4 @@
+mindspace.db
+pipeline.log
+__pycache__/
+*.csv
