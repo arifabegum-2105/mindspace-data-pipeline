@@ -9,7 +9,9 @@ logging.basicConfig(
     format="%(asctime)s %(levelname)s %(message)s",
 )
 
-STEPS = ["generate_data.py", "clean_data.py", "load_db.py", "transform.py", "quality_checks.py"]
+STEPS = ["generate_data.py", "clean_data.py", "load_db.py",
+         "merge_live.py", "transform.py", "quality_checks.py"]
+
 
 logging.info("Pipeline started")
 for step in STEPS:
